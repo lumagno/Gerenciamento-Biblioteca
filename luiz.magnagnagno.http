@@ -1,0 +1,6 @@
+@luiz.magnagnagno_HostAddress = http://localhost:5211
+
+GET {{luiz.magnagnagno_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

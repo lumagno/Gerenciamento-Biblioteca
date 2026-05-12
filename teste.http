@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:5211/api
+
+POST {{baseUrl}}/livro/cadastrar
+Content-Type: application/json
+
+{ 
+    "nome": "Clean Code",
+    "autor": "Uncle Bob",
+    "emprestado": false
+}
+
+@nome = "Clean Code"
+GET {{baseUrl}}/livro/buscar/{nome}
+
+GET {{baseUrl}}/livro/listar
+
+PUT {{baseUrl}}/livro/emprestar
+# Content-Type: application/json
+# {
+#     "nome": "Clean Code",
+#     "autor": "Uncle Bob",
+#     "emprestado": true
+# }
+
+PUT {{baseUrl}}/livro/devolver
+Content-Type: application/json
+# {
+#     "nome": "Clean Code",
+#     "autor": "Uncle Bob",
+#     "emprestado": false
+# }
+
+GET {{baseUrl}}/livro/disponiveis
+
+GET {{baseUrl}}/livro/emprestados
+
+@nome = "Clean Code"
+DELETE {{baseUrl}}/livro/{{nome}}
